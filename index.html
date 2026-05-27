@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>认识自我</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="home-card" aria-labelledby="app-title">
+      <div class="soft-mark" aria-hidden="true">
+        <span></span>
+      </div>
+
+      <p class="eyebrow">心理学科普体验</p>
+      <h1 id="app-title">认识自我</h1>
+      <p class="intro">用几个温和的小体验，慢慢靠近自己的优势、记忆、注意和内在画像。</p>
+
+      <nav class="menu" aria-label="首页功能">
+        <button class="menu-button" type="button" data-page="strengths">
+          <span class="button-icon">+</span>
+          <span>自我优势体验</span>
+        </button>
+        <button class="menu-button" type="button" data-page="memory">
+          <span class="button-icon">~</span>
+          <span>自我记忆体验</span>
+        </button>
+        <button class="menu-button" type="button" data-page="attention">
+          <span class="button-icon">*</span>
+          <span>自我与注意</span>
+        </button>
+        <button class="menu-button" type="button" data-page="portrait">
+          <span class="button-icon">#</span>
+          <span>我的自我画像</span>
+        </button>
+        <button class="menu-button" type="button" data-page="summary">
+          <span class="button-icon">=</span>
+          <span>我的自我总结</span>
+        </button>
+      </nav>
+
+      <p class="tip" id="tip-text">点击任意按钮，可以先看到对应模块提示。</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

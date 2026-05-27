@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>自我记忆体验</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="home-card page-card" aria-labelledby="page-title">
+      <a class="back-link" href="index.html" aria-label="返回首页">返回</a>
+
+      <p class="eyebrow">认识自我</p>
+      <h1 id="page-title">自我记忆体验</h1>
+
+      <div class="module-panel memory-intro" id="memory-intro">
+        <h2>你的大脑真的会优先记住和自己有关的信息吗？</h2>
+        <p>接下来你会看到一些词语。</p>
+        <p>请快速判断：</p>
+        <p class="question-text">“这个词像不像你？”</p>
+        <p>不要想太久，凭第一感觉即可。</p>
+      </div>
+
+      <div class="memory-stage hidden" id="memory-stage">
+        <p class="task-count" id="word-count">第 1 个词</p>
+        <div class="word-card">
+          <p id="memory-word">外向</p>
+        </div>
+        <div class="choice-row memory-choice-row">
+          <button class="choice-button match" type="button" data-self="yes">像我</button>
+          <button class="choice-button mismatch" type="button" data-self="no">不像我</button>
+        </div>
+      </div>
+
+      <div class="module-panel recall-panel hidden" id="recall-panel">
+        <h2>你还能记得刚才出现过哪些词吗？</h2>
+        <p>接下来会进入记忆测试。你会看到一些刚才出现过的旧词，也会看到一些没有出现过的新词。</p>
+        <p>请判断每个词是否刚才出现过。</p>
+      </div>
+
+      <div class="memory-stage hidden" id="test-stage">
+        <p class="task-count" id="test-count">第 1 题</p>
+        <div class="word-card test-word-card">
+          <p id="test-word">外向</p>
+        </div>
+        <div class="choice-row memory-choice-row">
+          <button class="choice-button match" type="button" data-seen="old">出现过</button>
+          <button class="choice-button mismatch" type="button" data-seen="new">没出现过</button>
+        </div>
+      </div>
+
+      <div class="result-panel hidden" id="result-panel">
+        <h2>你的结果</h2>
+        <div class="result-grid">
+          <div class="result-item">
+            <span>总正确率</span>
+            <strong id="total-accuracy">0%</strong>
+          </div>
+          <div class="result-item">
+            <span>“像我”词汇记忆正确率</span>
+            <strong id="self-accuracy">0%</strong>
+          </div>
+          <div class="result-item">
+            <span>“不像我”词汇记忆正确率</span>
+            <strong id="not-self-accuracy">0%</strong>
+          </div>
+        </div>
+        <p class="explain-text">
+          这就是心理学里常说的“自我参照效应”：当信息和“我是谁”“像不像我”发生联系时，大脑往往会加工得更深入，所以之后可能更容易记住。你的结果只是一次小体验，不是正式测评。
+        </p>
+      </div>
+
+      <button class="primary-button" id="memory-start" type="button">开始体验</button>
+    </section>
+  </main>
+  <script src="memory.js"></script>
+</body>
+</html>

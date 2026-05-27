@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的自我画像</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="home-card page-card profile-card" aria-labelledby="page-title">
+      <a class="back-link" href="index.html" aria-label="返回首页">返回首页</a>
+
+      <p class="eyebrow">认识自我</p>
+      <h1 id="page-title">我的自我画像</h1>
+      <p class="intro">回答 10 个轻量问题，看看今天的你更接近哪一种温和画像。</p>
+
+      <div class="profile-stage" id="profile-stage">
+        <p class="task-count" id="profile-count">第 1 / 10 题</p>
+        <div class="profile-question-card fade-in" id="question-card">
+          <p class="dimension-label" id="dimension-label">自我关注</p>
+          <h2 id="question-text">我经常觉察到自己当下的想法和感受。</h2>
+          <div class="scale-hint">
+            <span>非常不像我</span>
+            <span>非常像我</span>
+          </div>
+          <div class="scale-row" id="scale-row" aria-label="1到5分选择">
+            <button type="button" data-score="1">1</button>
+            <button type="button" data-score="2">2</button>
+            <button type="button" data-score="3">3</button>
+            <button type="button" data-score="4">4</button>
+            <button type="button" data-score="5">5</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="profile-result hidden" id="profile-result">
+        <p class="result-kicker">你的自我画像</p>
+        <div class="portrait-badge" id="portrait-badge">内在观察型</div>
+        <h2 id="profile-type">内在观察型</h2>
+        <p class="portrait-summary" id="profile-description">你对自己的内在变化比较敏感，容易觉察想法和情绪的细微变化。</p>
+
+        <div class="portrait-section">
+          <h3>温和解释</h3>
+          <p id="profile-explanation">这种状态说明你比较愿意向内看，也可能会花时间理解自己为什么这样感受。</p>
+        </div>
+
+        <div class="portrait-section suggestion">
+          <h3>今日建议</h3>
+          <p id="profile-suggestion">今天可以写下一个让你有感受的小瞬间，只记录，不急着评价。</p>
+        </div>
+
+        <a class="primary-link" href="summary.html">查看我的自我总结</a>
+        <a class="primary-link" href="index.html">返回首页</a>
+      </div>
+    </section>
+  </main>
+  <script src="profile.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>自我优势体验</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="home-card page-card" aria-labelledby="page-title">
+      <a class="back-link" href="index.html" aria-label="返回首页">返回</a>
+
+      <p class="eyebrow">认识自我</p>
+      <h1 id="page-title">自我优势体验</h1>
+      <p class="intro">先记住人物和图形的关系，再判断屏幕中出现的组合是否匹配。</p>
+
+      <div class="module-panel learning-panel" id="learning-panel">
+        <h2>先学习这三组关系</h2>
+        <div class="rule-list">
+          <div class="rule-item">
+            <span class="shape shape-circle" aria-hidden="true"></span>
+            <span>你 = 圆形</span>
+          </div>
+          <div class="rule-item">
+            <span class="shape shape-square" aria-hidden="true"></span>
+            <span>朋友 = 正方形</span>
+          </div>
+          <div class="rule-item">
+            <span class="shape shape-triangle" aria-hidden="true"></span>
+            <span>陌生人 = 三角形</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="task-panel hidden" id="task-panel">
+        <p class="task-count" id="task-count">第 1 题</p>
+        <div class="stimulus-card">
+          <p class="stimulus-word" id="stimulus-word">你</p>
+          <div class="stimulus-shape" id="stimulus-shape" aria-label="图形"></div>
+        </div>
+        <p class="feedback" id="feedback">请判断这个组合是否匹配。</p>
+      </div>
+
+      <button class="primary-button" id="start-button" type="button">我记住了，开始任务</button>
+
+      <div class="choice-row hidden" id="choice-row">
+        <button class="choice-button match" type="button" data-answer="match">匹配</button>
+        <button class="choice-button mismatch" type="button" data-answer="mismatch">不匹配</button>
+      </div>
+    </section>
+  </main>
+  <script src="strengths.js"></script>
+</body>
+</html>

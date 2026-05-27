@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>自我会吸引你的注意吗？</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="home-card page-card attention-card" aria-labelledby="page-title">
+      <a class="back-link" href="index.html" aria-label="返回首页">返回首页</a>
+
+      <p class="eyebrow">认识自我</p>
+      <h1 id="page-title">自我会吸引你的注意吗？</h1>
+
+      <div class="module-panel attention-intro" id="attention-intro">
+        <h2>任务说明</h2>
+        <p>屏幕上会出现“你、朋友、陌生人”三个词，同时其中一个词旁边会出现一个小星星。</p>
+        <p>请尽快点击星星所在的位置。</p>
+        <p class="question-text">一共 50 次，请凭第一反应点击左、中、右区域。</p>
+      </div>
+
+      <div class="attention-stage hidden" id="attention-stage">
+        <p class="task-count" id="attention-count">第 1 / 50 次</p>
+        <div class="attention-grid" id="attention-grid" aria-label="注意力任务区域">
+          <button class="attention-zone" type="button" data-position="left">
+            <span class="star" aria-hidden="true">★</span>
+            <span class="identity-word">你</span>
+            <span class="zone-label">左</span>
+          </button>
+          <button class="attention-zone" type="button" data-position="middle">
+            <span class="star" aria-hidden="true">★</span>
+            <span class="identity-word">朋友</span>
+            <span class="zone-label">中</span>
+          </button>
+          <button class="attention-zone" type="button" data-position="right">
+            <span class="star" aria-hidden="true">★</span>
+            <span class="identity-word">陌生人</span>
+            <span class="zone-label">右</span>
+          </button>
+        </div>
+        <p class="feedback" id="attention-feedback">看到星星后，请点击它所在的区域。</p>
+      </div>
+
+      <div class="result-panel hidden" id="attention-result">
+        <h2>你的结果</h2>
+        <div class="result-grid">
+          <div class="result-item">
+            <span>总正确率</span>
+            <strong id="attention-accuracy">0%</strong>
+          </div>
+          <div class="result-item">
+            <span>星星在“你”旁边时的平均反应时</span>
+            <strong id="self-rt">0 ms</strong>
+          </div>
+          <div class="result-item">
+            <span>星星在非“你”旁边时的平均反应时</span>
+            <strong id="other-rt">0 ms</strong>
+          </div>
+        </div>
+        <p class="explain-text">
+          如果你在“你”旁边出现星星时反应更快，可能说明自我相关信息更容易吸引你的注意。这个体验只是心理学科普小任务，不代表正式实验结果，也不用于诊断。
+        </p>
+      </div>
+
+      <button class="primary-button" id="attention-start" type="button">开始体验</button>
+    </section>
+  </main>
+  <script src="attention.js"></script>
+</body>
+</html>
